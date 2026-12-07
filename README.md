@@ -26,7 +26,7 @@ I build data pipelines and software systems with an emphasis on correctness, rep
 
 - Built a layered PostgreSQL warehouse and Python + SQL pipeline over 15 ETFs and 32,000+ daily rows, with asyncio-based concurrent ingestion.
 - Enforced point-in-time correctness with 36 pytest cases and 6 database invariants checking temporal alignment, ingestion, and backtest arithmetic.
-- Implemented walk-forward validation (5 expanding folds, 60-trading-day embargo) and backtested three positioning rules net of transaction costs against buy-and-hold (Sharpe 1.48 vs. 1.22 and 0.66), confirming no exploitable edge.
+- Implemented walk-forward validation (5 expanding folds, 60-trading-day embargo) and backtested two trading rules net of transaction costs against an always-invested benchmark: both lost (Sharpe 1.22 and 0.66 vs. 1.48), confirming no exploitable edge.
 - Extending it with the LangGraph multi-agent market-sentiment workflow below.
 
 **[Market-Sentiment Agent Pipeline](https://github.com/will13cb/market-sentiment)**
